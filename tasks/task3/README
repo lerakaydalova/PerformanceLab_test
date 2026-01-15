@@ -1,0 +1,2 @@
+Запуск:
+python task3.py values.json tests.json report.json
